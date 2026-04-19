@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cipher</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="cipher_icon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+  <style>
+      .hero-bg {
+      background-image: url('ciphers.png'); /* Replace with your image */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      min-height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+    .hero-bg::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.5); /* Dark overlay for readability */
+      z-index: 1;
+    }
+
+    .hero-bg .main__container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-bg h1 {
+      font-size: 4rem;
+      margin-bottom: 10px;
+    }
+
+    .hero-bg p {
+      font-size: 1.5rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    /* Responsive Design */
+    @media screen and (max-width: 768px) {
+        .main__content h1 {
+            font-size: 3rem;
+        }
+
+        .main__content p {
+            font-size: 1.2rem;
+        }
+    }
+
+    @media screen and (max-width: 480px) {
+        .main__content h1 {
+            font-size: 2.5rem;
+        }
+
+        .main__content p {
+            font-size: 1rem;
+        }
+    }
+    .summary-section {
+      padding: 60px 20px;
+      background-color: #f9fafb; /* subtle off-white background */
+      display: flex;
+      justify-content: center;
+    }
+
+    .summary-container {
+      max-width: 800px;
+      text-align: center;
+      font-size: 1.125rem;
+      line-height: 1.8;
+      color: #1f2937; /* dark gray for good readability */
+      font-family: 'Inter', 'Segoe UI', sans-serif;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 1rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    .summary-container strong {
+      color: #0f172a; /* slightly darker for emphasis */
+    }
+
+    .summary-container code {
+      background-color: #e2e8f0;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: 'Courier New', monospace;
+      font-size: 0.95rem;
+    }
+
+    /* Feature Section Styling */
+
+    .key-specs__title {
+      text-align: center;
+      font-size: 2rem;
+      margin: 40px;
+      font-weight: 600;
+    }
+
+    .features {
+      background-color: #ffffff;
+      padding: 50px 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .features__container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .features__container h2 {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 40px;
+    }
+
+    .features__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .feature__card {
+      text-align: center;
+      padding: 20px;
+      background-color: #f9f9f9;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      position: relative;
+      z-index: 2;
+    }
+
+    .feature__card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .feature__card i {
+      font-size: 28px;
+      color: #0077ff;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .feature__card span {
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .feature__tooltip {
+      margin-top: 30px;
+      margin-bottom: 50px;
+      max-width: 600px;
+      text-align: center;
+      font-size: 16px;
+      color: #444;
+      margin-left: auto;
+      margin-right: auto;
+      font-style: italic;
+      background-color: #f1f1f1;
+      padding: 10px 20px;
+      border-radius: 8px;
+      min-height: 40px;
+      height: auto;
+      transition: opacity 0.3s ease-in-out;
+      opacity: 0;
+      visibility: hidden;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Nav bar SECTION -->
+  <nav class="navbar">
+    <div class="navbar__container">
+      <a href="/" id="navbar__logo"><img src="cipher.jpg" alt="Cipher Logo" /></a>
+      <div class="navbar__toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+      <ul class="navbar__menu">
+        <li class="navbar__item"><a href="/" class="navbar__links">Home</a></li>
+        <li class="navbar__item"><a href="/about.html" class="navbar__links">About</a></li>
+        <li class="navbar__btn">
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSdUtqfrCAe447EJIJUJvL2SkHwSrN0en9de4lTAkyYRWoLvBQ/viewform?usp=header" class="button" target="_blank">Get Started</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-bg">
+    <div class="main__container">
+      <div class="main__content">
+        <h1>About Us</h1>
+        <p>At Cipher, security isn’t an add-on—it’s the foundation. Here’s what makes us unique.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="summary-section">
+    <div class="summary-container">
+      <p>
+        Cipher is an all-in-one platform built for one purpose: <strong>security-first sharing</strong>.
+        Unlike Google Drive or Dropbox, Cipher gives complete ownership and control to file owners.
+        Our encrypted, proprietary <code>.cip</code> format ensures that even if someone downloads your file,
+        it cannot be viewed or accessed without your approval.
+        <br><br>
+        AI image protection blocks screenshots and snapshots. Our advanced machine learning models detect and redact
+        sensitive information in documents, photos, and videos before you share them.
+        Whether you're a business or an individual, Cipher gives you the tools to share files confidently and securely.
+      </p>
+    </div>
+  </section>
+
+  <!-- Key Specifications -->
+  <section class="key-specs__section">
+    <div class="key-specs__container">
+      <h2 class="key-specs__title">Key Specifications</h2>
+      <div class="features__grid">
+        <div class="feature__card" data-description="Files are sent with robust encryption keys that prevent interception and unauthorized access."><i class="fas fa-lock"></i><span>Encryption</span></div>
+        <div class="feature__card" data-description="Track who shares or tries to share your files—see timestamps and identities in detail."><i class="fas fa-fingerprint"></i><span>Tracking</span></div>
+        <div class="feature__card" data-description="Recipients can download files but require your approval to share them. Files are locked unless accessed by an approved user."><i class="fas fa-share-alt"></i><span>Sharing Control</span></div>
+        <div class="feature__card" data-description="AI detects third-party cameras and blocks screenshots or snapshots of confidential files."><i class="fas fa-camera-slash"></i><span>AI Image Protection</span></div>
+        <div class="feature__card" data-description="Cipher files are stored in the proprietary .cip format, ensuring only our platform can access them."><i class="fas fa-file-code"></i><span>.cip Format</span></div>
+        <div class="feature__card" data-description="Store all digital media securely—photos, videos, documents—all in one protected space."><i class="fas fa-cloud-upload-alt"></i><span>Cloud Storage</span></div>
+        <div class="feature__card" data-description="Edit documents and videos directly. Our AI detects and suggests edits to remove sensitive data like PINs or secrets."><i class="fas fa-edit"></i><span>Smart Editing</span></div>
+        <div class="feature__card" data-description="View and save media of any file type within Cipher."><i class="fas fa-file-alt"></i><span>Universal Viewer</span></div>
+        <div class="feature__card" data-description="Connect Cipher with other platforms to simplify file sharing across tools."><i class="fas fa-plug"></i><span>Integrations</span></div>
+        <div class="feature__card" data-description="When breaches are detected, Cipher verifies users with a passcode prompt. We also help generate and remember strong passwords."><i class="fas fa-key"></i><span>Pass-Key Login</span></div>
+        <div class="feature__card" data-description="Your intelligent assistant for all things security and content management within Cipher."><i class="fas fa-robot"></i><span>AI Buddy</span></div>
+        <div class="feature__card" data-description="Send high-volume media quickly and securely through Cipher’s platform."><i class="fas fa-file-export"></i><span>Large File Transfer</span></div>
+        <div class="feature__card" data-description="Receive confirmations when someone receives or accesses your file. You’re always in control."><i class="fas fa-user-check"></i><span>Access Confirmations</span></div>
+      </div>
+      <div class="feature__tooltip" id="featureTooltip"></div>
+    </div>
+  </section>
+
+  <script>
+    const featureCards = document.querySelectorAll('.feature__card');
+    const tooltip = document.getElementById('featureTooltip');
+  
+    featureCards.forEach(card => {
+      card.addEventListener('mouseenter', () => {
+        tooltip.textContent = card.getAttribute('data-description');
+        tooltip.style.opacity = '1';
+        tooltip.style.visibility = 'visible';
+      });
+  
+      card.addEventListener('mouseleave', () => {
+        tooltip.style.opacity = '0';
+        tooltip.style.visibility = 'hidden';
+      });
+    });
+  </script>
+  
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo"><img src="cipherr.png" alt="Cipher Logo" /></div>
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="index.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="footer-subscribe">
+        <h3>Subscribe</h3>
+        <p>Get updates & exclusive offers</p>
+        <form>
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Cipher. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

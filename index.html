@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cipher</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="cipher_icon.png">
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+<body>
+    <!-- Nav bar SECTION -->
+    <nav class="navbar">
+        <div class="navbar__container">
+            <a href="/" id="navbar__logo">
+                <img src="cipher.jpg" alt="Cipher Logo">
+            </a>
+            <div class="navbar__toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="navbar__menu">
+                <li class="navbar__item">
+                    <a href="/" class="navbar__links">Home</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="/about.html" class="navbar__links">About</a>
+                </li>
+
+                <li class="navbar__btn">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdUtqfrCAe447EJIJUJvL2SkHwSrN0en9de4lTAkyYRWoLvBQ/viewform?usp=header" class="button" target="_blank">Get Started</a>
+
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+    <!-- Hero SECTION -->
+    <div class="main">
+        <div class="video-overlay"></div>
+        <div class="main__container">
+            <div class="main__img--container">
+                <video autoplay muted loop playsinline class="main__video">
+                    <source src="video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="main__content">
+                <h1>The Future of Secure File Sharing for Businesses</h1>
+                <p>Keep your sensitive data protected with AI-powered encryption, tracking, and access control</p>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdUtqfrCAe447EJIJUJvL2SkHwSrN0en9de4lTAkyYRWoLvBQ/viewform?usp=header" target="_blank" class="main__btn">
+                    Sign up to join our waitlist
+                </a>
+            </div>
+            
+        </div>
+    </div>
+    
+    <!-- Features Section -->
+    <section class="features">
+        <h2 class="features__title">What Makes Us Different</h2>
+        <div class="features__container">
+            
+            <!-- Feature 1 -->
+            <div class="feature">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Your Files, Secured Like Never Before</h3>
+                <p>Our proprietary <strong>.cip encryption</strong> ensures maximum security for your files, making them tamper-proof and protected against unauthorized access.</p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature">
+                <i class="fas fa-user-shield"></i>
+                <h3>Stay in Control of Your Shared Files</h3>
+                <p>Track every digital footprint with <strong>granular sharing approvals</strong> and real-time monitoring, giving you full control over your shared documents.</p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="feature">
+                <i class="fas fa-eye-slash"></i>
+                <h3>No More Unauthorized Screenshots</h3>
+                <p>AI-powered <strong>screenshot detection</strong> blocks and notifies you of any attempts to capture sensitive information.</p>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="feature">
+                <i class="fas fa-handshake"></i>
+                <h3>Built for Enterprises, Trusted by Businesses</h3>
+                <p>Leading companies rely on us. Explore <strong>testimonials & case studies</strong> to see how our platform secures and enhances business operations.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- pricing section -->
+    <section class="pricing">
+        <h2 class="pricing__title" id="pricing">Choose the Best Plan for You</h2>
+        <div class="pricing__container">
+            
+            <!-- Standard Plan -->
+            <div class="pricing__card">
+                <h3>Standard</h3>
+                <p class="pricing__price">$15<span>/user/month</span></p>
+                <ul class="pricing__features">
+                    <li><i class="fas fa-check-circle"></i> Basic Encryption & Tracking</li>
+                    <li><i class="fas fa-check-circle"></i> Secure Sharing</li>
+                    <li><i class="fas fa-check-circle"></i> Multi-Factor Authentication</li>
+                </ul>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdUtqfrCAe447EJIJUJvL2SkHwSrN0en9de4lTAkyYRWoLvBQ/viewform?usp=header" target="_blank" class="pricing__btn">
+                    Get Started
+                </a>
+            </div>
+    
+            <!-- Business Plus Plan -->
+            <div class="pricing__card popular">
+                <h3>Business Plus</h3>
+                <p class="pricing__price">$26<span>/user/month</span></p>
+                <ul class="pricing__features">
+                    <li><i class="fas fa-check-circle"></i> All Standard Features</li>
+                    <li><i class="fas fa-check-circle"></i> Unlimited External Collaborations</li>
+                    <li><i class="fas fa-check-circle"></i> Integration with Third-Party Tools</li>
+                </ul>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdUtqfrCAe447EJIJUJvL2SkHwSrN0en9de4lTAkyYRWoLvBQ/viewform?usp=header" target="_blank" class="pricing__btn">
+                    Get Business Plus
+                </a>
+            </div>
+    
+            <!-- Enterprise Plan -->
+            <div class="pricing__card">
+                <h3>Enterprise</h3>
+                <p class="pricing__price">Custom Pricing</p>
+                <ul class="pricing__features">
+                    <li><i class="fas fa-check-circle"></i> All Business Plus Features</li>
+                    <li><i class="fas fa-check-circle"></i> AI-Powered Anti-Snapshot</li>
+                    <li><i class="fas fa-check-circle"></i> 50K API Calls Per Month</li>
+                </ul>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdUtqfrCAe447EJIJUJvL2SkHwSrN0en9de4lTAkyYRWoLvBQ/viewform?usp=header" target="_blank" class="pricing__btn">
+                    Contact Sales
+                </a>
+            </div>
+    
+        </div>
+    </section>
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="cipherr.png" alt="Cipher Logo">
+            </div>
+            
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-subscribe">
+                <h3>Subscribe</h3>
+                <p>Get updates & exclusive offers</p>
+                <form>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Cipher. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
